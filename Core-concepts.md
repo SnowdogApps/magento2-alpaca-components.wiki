@@ -12,15 +12,15 @@ Globals contains code that other components can inherit and modify, but is not d
 ## Elements
 Smallest UI parts should be added to this group.
 
-Elements can't depend on other element.
+Elements can't depend on another element.
 
 ## Modules
-It's place for complex UI parts, which use already created elements and custom code to connect it together.
+It's the place for complex UI parts, which use already created elements and custom code to connect it together.
 
-Module can't depend on other module.
+Module can't depend on another module.
 
 ## Views
-Designed to be a preview of already created elements and modules. You shouldn't write any custom code here.
+Designed to be a preview of already created elements and modules.
 
 
 ***
@@ -42,7 +42,7 @@ Designed to be a preview of already created elements and modules. You shouldn't 
 * By default alpaca components uses up to 7 step grayscale
 
 
-If you need some inspiration how to name your component check one of these lib:
+If you need some inspiration how to name your component check one of these libs:
 * https://semantic-ui.com/introduction/integrations.html
 * https://v4-alpha.getbootstrap.com/components/alerts/
 * http://demo.patternlab.io/
