@@ -1,6 +1,6 @@
 # Accessibility
 
-## `aria-label` in buttons
+## `aria-label` for buttons
 
 We should add `aria-label` attribute to button if:
 * the button doesn't have a label text - it contains an icon or image instead
